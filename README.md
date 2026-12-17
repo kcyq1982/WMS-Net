@@ -128,5 +128,5 @@ The model has 30.3M parameters. Three seeds give a test Dice of 0.8965 +/- 0.004
 
 ## Contact
 
-Teng Wen, School of Information Engineering, Shaanxi Institute of International
+Teng Wen, School of Information Engineering, Shaanxi University of International
 Trade & Commerce, Xi'an, China. Email: 147937298@qq.com
