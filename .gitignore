@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pth
+*.npz
+cache/
+outputs/
+data/ISIC2018/
+data/PH2/
+weights/
